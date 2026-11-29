@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-11-28T18:58:36Z",
+ "atualizado": "2026-11-29T01:18:44Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
   "NAT": {
    "nome": "Natal",
    "limite": 1000,
-   "mediana": 2126.0,
+   "mediana": 1839.0,
    "ofertas": [
     {
      "ida": "2027-02-19",
@@ -41,20 +41,12 @@
      "link": "https://www.aviasales.com/search/BSB2201NAT27011?t=G318006537001800663300000160BSBNAT18010200001801073400000890NATGRUBSB_bebf2353a118e74dc59194cc67bd8e71_16224&search_date=28112026&expected_price_uuid=01a21fbe-25b3-8030-2344-7c26afcde296&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=is-zKKhKLsnynSZLc7hpww&expected_price_source=share&expected_price_currency=brl&expected_price=1098"
     },
     {
-     "ida": "2026-12-23",
-     "volta": "2026-12-28",
-     "preco": 1599.0,
-     "escalas": 0,
-     "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB2312NAT28121?t=LA17980605001798070100000160BSBNAT17984334001798443600000170NATBSB_e2006e5c4d878ca0537d2abdfa11fec8_22056&search_date=21112026&expected_price_uuid=01a2002e-5b6d-8031-27d6-fb71bbbf46e0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rkXQ-lOxfB27k77PabWSYg&expected_price_source=share&expected_price_currency=brl&expected_price=1599"
-    },
-    {
-     "ida": "2027-01-08",
-     "volta": "2027-01-13",
-     "preco": 1839.0,
+     "ida": "2027-01-09",
+     "volta": "2027-01-15",
+     "preco": 1806.0,
      "escalas": 1,
      "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB0801NAT13011?t=G317994441001799453700000160BSBNAT17998104001799837400000450NATGRUBSB_426dc5d7033819299b6553325254a272_27172&search_date=28112026&expected_price_uuid=01a21fbe-22ea-8031-62a4-3ea3f553bf0f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=upvBR-8HbfhmPxK6SwZxoA&expected_price_source=share&expected_price_currency=brl&expected_price=1839"
+     "link": "https://www.aviasales.com/search/BSB0901NAT15011?t=LA17995293001799538900000160BSBNAT18000069001800036600000495NATRECBSB_bce0f71ae60868b162e8d57fb96aa0f8_26543&search_date=28112026&expected_price_uuid=01a2243b-4d25-8030-22fb-fdc41538801c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5AiRiLjWu2TTNAmaJE5WgQ&expected_price_source=share&expected_price_currency=brl&expected_price=1806"
     }
    ],
    "serie": [
@@ -145,6 +137,10 @@
     {
      "d": "2026-11-28",
      "min": 735.0
+    },
+    {
+     "d": "2026-11-29",
+     "min": 735.0
     }
    ]
   },
@@ -192,14 +188,6 @@
      "escalas": 0,
      "fonte": "Aviasales",
      "link": "https://www.aviasales.com/search/BSB2201SAO28011?t=AD18006456001800651600000100BSBVCP18011781001801183800000095VCPBSB_6c6b3bdeb1a41ac82c173eb16e7ad5d2_7729&search_date=26112026&expected_price_uuid=01a21837-c954-8030-6cc3-6fc66d3f7780&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPhALUXcsBDKTWQBVSXNlg&expected_price_source=share&expected_price_currency=brl&expected_price=531"
-    },
-    {
-     "ida": "2026-12-23",
-     "volta": "2026-12-25",
-     "preco": 972.0,
-     "escalas": 0,
-     "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB2312SAO25121?t=LA17980587001798064400000095BSBVCP17982183001798224000000095VCPBSB_1520dbe386f5dd6d06317d9c82dce6c6_13411&search_date=21112026&expected_price_uuid=01a1ff8c-094a-8040-af59-d2746e87f81b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qrvwCv23_t4mAGUHNCsbVQ&expected_price_source=share&expected_price_currency=brl&expected_price=972"
     }
    ],
    "serie": [
@@ -310,13 +298,17 @@
     {
      "d": "2026-11-28",
      "min": 360.0
+    },
+    {
+     "d": "2026-11-29",
+     "min": 360.0
     }
    ]
   },
   "RIO": {
    "nome": "Rio de Janeiro",
    "limite": 700,
-   "mediana": 1067.0,
+   "mediana": 1058.0,
    "ofertas": [
     {
      "ida": "2027-03-19",
@@ -351,20 +343,20 @@
      "link": "https://www.aviasales.com/search/BSB2201RIO27011?t=G318006537001800660000000105BSBGIG18010851001801091700000110GIGBSB_621058eccb53d7efc2ec74159cf01889_8718&search_date=28112026&expected_price_uuid=01a21fbe-8ab3-8030-a8b9-d2a4d84d2028&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EOeGLwpYau4sbTKaHZW7Jg&expected_price_source=share&expected_price_currency=brl&expected_price=590"
     },
     {
-     "ida": "2027-01-08",
-     "volta": "2027-01-13",
-     "preco": 767.0,
-     "escalas": 1,
-     "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB0801RIO13011?t=AD17994009001799423400000375BSBVIXGIG17998242001799837700000225SDUCGHBSB_b41fca7d368a589f8b1b3b0da5796e5b_11333&search_date=28112026&expected_price_uuid=01a21fbe-89f2-8031-248d-d80726640a04&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1zyR-9BWKvi1vtr1kWUyyg&expected_price_source=share&expected_price_currency=brl&expected_price=767"
-    },
-    {
      "ida": "2027-02-05",
      "volta": "2027-02-10",
      "preco": 1058.0,
      "escalas": 1,
      "fonte": "Aviasales",
      "link": "https://www.aviasales.com/search/BSB0502RIO10021?t=G318018201001801857600000625BSBVIXGIG18022950001802327700000545GIGRECBSB_864563fadc2ceaa3314e1705ab5f9409_15633&search_date=28112026&expected_price_uuid=01a21fbe-8e59-8030-a0f3-4442fcce0c5e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HhEusBTUCIBEvqOQ3Ecd9g&expected_price_source=share&expected_price_currency=brl&expected_price=1058"
+    },
+    {
+     "ida": "2026-12-29",
+     "volta": "2027-01-04",
+     "preco": 1421.0,
+     "escalas": 1,
+     "fonte": "Aviasales",
+     "link": "https://www.aviasales.com/search/BSB2912RIO04011?t=LA17985726001798578900000105BSBGIG17990619001799110200000805SDUVCPBSB_6c4caa9961f7dbee816943b6788ee92e_20644&search_date=26112026&expected_price_uuid=01a21973-ab40-8031-2d49-d62fb4066242&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KdrOtuBXlwwd-rB-Zf38uw&expected_price_source=share&expected_price_currency=brl&expected_price=1421"
     }
    ],
    "serie": [
@@ -474,6 +466,10 @@
     },
     {
      "d": "2026-11-28",
+     "min": 488.0
+    },
+    {
+     "d": "2026-11-29",
      "min": 488.0
     }
    ]
