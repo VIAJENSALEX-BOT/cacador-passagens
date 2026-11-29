@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-11-29T01:18:44Z",
+ "atualizado": "2026-11-29T07:20:54Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
   "NAT": {
    "nome": "Natal",
    "limite": 1000,
-   "mediana": 1839.0,
+   "mediana": 1822.5,
    "ofertas": [
     {
      "ida": "2027-02-19",
