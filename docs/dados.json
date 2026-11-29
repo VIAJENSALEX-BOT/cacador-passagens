@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-11-29T07:20:54Z",
+ "atualizado": "2026-11-29T13:07:31Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
   "NAT": {
    "nome": "Natal",
    "limite": 1000,
-   "mediana": 1822.5,
+   "mediana": 1686.0,
    "ofertas": [
     {
      "ida": "2027-02-19",
@@ -341,14 +341,6 @@
      "escalas": 0,
      "fonte": "Aviasales",
      "link": "https://www.aviasales.com/search/BSB2201RIO27011?t=G318006537001800660000000105BSBGIG18010851001801091700000110GIGBSB_621058eccb53d7efc2ec74159cf01889_8718&search_date=28112026&expected_price_uuid=01a21fbe-8ab3-8030-a8b9-d2a4d84d2028&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EOeGLwpYau4sbTKaHZW7Jg&expected_price_source=share&expected_price_currency=brl&expected_price=590"
-    },
-    {
-     "ida": "2027-02-05",
-     "volta": "2027-02-10",
-     "preco": 1058.0,
-     "escalas": 1,
-     "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB0502RIO10021?t=G318018201001801857600000625BSBVIXGIG18022950001802327700000545GIGRECBSB_864563fadc2ceaa3314e1705ab5f9409_15633&search_date=28112026&expected_price_uuid=01a21fbe-8e59-8030-a0f3-4442fcce0c5e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HhEusBTUCIBEvqOQ3Ecd9g&expected_price_source=share&expected_price_currency=brl&expected_price=1058"
     },
     {
      "ida": "2026-12-29",
