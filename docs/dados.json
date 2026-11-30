@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T13:29:18Z",
+ "atualizado": "2026-11-30T19:15:21Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
@@ -349,6 +349,14 @@
      "escalas": 0,
      "fonte": "Aviasales",
      "link": "https://www.aviasales.com/search/BSB2201RIO27011?t=G318006537001800660000000105BSBGIG18010851001801091700000110GIGBSB_621058eccb53d7efc2ec74159cf01889_8718&search_date=28112026&expected_price_uuid=01a21fbe-8ab3-8030-a8b9-d2a4d84d2028&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EOeGLwpYau4sbTKaHZW7Jg&expected_price_source=share&expected_price_currency=brl&expected_price=590"
+    },
+    {
+     "ida": "2027-01-08",
+     "volta": "2027-01-13",
+     "preco": 1049.0,
+     "escalas": 1,
+     "fonte": "Aviasales",
+     "link": "https://www.aviasales.com/search/BSB0801RIO13011?t=G317994009001799423400000375BSBVIXGIG17998755001799882100000110GIGBSB_3e803e067c7a62346533daf230a2cfcf_15517&search_date=30112026&expected_price_uuid=01a22d19-f678-8040-2f54-bb1389354460&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3DZOG2iIvGtuDj8gi-jJHA&expected_price_source=share&expected_price_currency=brl&expected_price=1049"
     },
     {
      "ida": "2026-12-29",
