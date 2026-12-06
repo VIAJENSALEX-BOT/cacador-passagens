@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T07:26:12Z",
+ "atualizado": "2026-12-06T20:26:53Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
@@ -316,7 +316,7 @@
   "RIO": {
    "nome": "Rio de Janeiro",
    "limite": 700,
-   "mediana": 934.0,
+   "mediana": 894.0,
    "ofertas": [
     {
      "ida": "2027-02-12",
