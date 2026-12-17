@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T00:00:22Z",
+ "atualizado": "2026-12-17T05:46:17Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
@@ -392,8 +392,16 @@
   "RIO": {
    "nome": "Rio de Janeiro",
    "limite": 700,
-   "mediana": 891.5,
+   "mediana": 892.0,
    "ofertas": [
+    {
+     "ida": "2027-02-14",
+     "volta": "2027-02-17",
+     "preco": 683.0,
+     "escalas": 0,
+     "fonte": "Aviasales",
+     "link": "https://www.aviasales.com/search/BSB1402RIO17021?t=G318026316001802637900000105BSBGIG18028509001802857500000110GIGBSB_25a30b344b42d08fe940e292c7b61b7e_9934&search_date=17122026&expected_price_uuid=01a28172-779b-8030-a76b-55773d4bdcad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zWyaQMc05Uju50ipJuCWbw&expected_price_source=share&expected_price_currency=brl&expected_price=683"
+    },
     {
      "ida": "2027-01-13",
      "volta": "2027-01-19",
@@ -586,7 +594,7 @@
     },
     {
      "d": "2026-12-17",
-     "min": 892.0
+     "min": 683.0
     }
    ]
   }
