@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T22:49:11Z",
+ "atualizado": "2026-12-25T05:54:59Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
@@ -167,7 +167,7 @@
   "SAO": {
    "nome": "São Paulo",
    "limite": 700,
-   "mediana": 588.0,
+   "mediana": 581.0,
    "ofertas": [
     {
      "ida": "2027-03-18",
@@ -212,10 +212,10 @@
     {
      "ida": "2027-01-07",
      "volta": "2027-01-10",
-     "preco": 1532.0,
-     "escalas": 1,
+     "preco": 1411.0,
+     "escalas": 0,
      "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB0701SAO10011?t=AD17993496001799355600000100BSBVCP17995638001799593200000490GRUCNFBSB_424923498fb0c48a8c0d6fc79e5a3b8f_22543&search_date=17122026&expected_price_uuid=01a28647-f928-8030-6f65-1fac36f5d2c3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QbyV8iY8g8lRmGPukyOiBA&expected_price_source=share&expected_price_currency=brl&expected_price=1532"
+     "link": "https://www.aviasales.com/search/BSB0701SAO10011?t=LA17992983001799304600000105BSBCGH17995608001799566800000100GRUBSB_2189f07447793e28986df26bc773ad81_20696&search_date=24122026&expected_price_uuid=01a2a56e-61bd-8040-20bb-f5c0d05fc91f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Nc7mxkUDFORzL_DKePlpJg&expected_price_source=share&expected_price_currency=brl&expected_price=1411"
     }
    ],
    "serie": [
@@ -430,6 +430,10 @@
     {
      "d": "2026-12-24",
      "min": 314.0
+    },
+    {
+     "d": "2026-12-25",
+     "min": 315.0
     }
    ]
   },
@@ -439,14 +443,6 @@
    "mediana": 892.0,
    "ofertas": [
     {
-     "ida": "2027-03-06",
-     "volta": "2027-03-08",
-     "preco": 501.0,
-     "escalas": 0,
-     "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB0603RIO08031?t=LA18043614001804367700000105BSBGIG18044979001804504200000105SDUBSB_d0ed226ea53930c26ad3fd85e0eaa20c_7345&search_date=24122026&expected_price_uuid=01a2a5e7-0897-8040-6483-4e786609e93b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=agsEm-X7SnpqLEeNqvfYTA&expected_price_source=share&expected_price_currency=brl&expected_price=501"
-    },
-    {
      "ida": "2027-03-18",
      "volta": "2027-03-21",
      "preco": 511.0,
@@ -455,12 +451,20 @@
      "link": "https://www.aviasales.com/search/BSB1803RIO21031?t=G318053964001805402700000105BSBGIG18056091001805615400000105GIGBSB_1721d03d0c848a9397daf6802d6e674c_7489&search_date=24122026&expected_price_uuid=01a2a66f-123b-8040-ae6b-1fbcaa6ca86f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SwMZL822ihUh37fZUqzniQ&expected_price_source=share&expected_price_currency=brl&expected_price=511"
     },
     {
-     "ida": "2027-02-17",
-     "volta": "2027-02-22",
-     "preco": 577.0,
+     "ida": "2027-03-06",
+     "volta": "2027-03-08",
+     "preco": 522.0,
      "escalas": 0,
      "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB1702RIO22021?t=G318028908001802897100000105BSBGIG18033192001803325800000110GIGBSB_e60a257ab92317009342ff315592072f_8467&search_date=24122026&expected_price_uuid=01a2a5bc-981f-8030-2d79-cbb5dd9dcb23&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lTt9Jjh7u3u3nbXZ5V8kuw&expected_price_source=share&expected_price_currency=brl&expected_price=577"
+     "link": "https://www.aviasales.com/search/BSB0603RIO08031?t=LA18043563001804362600000105BSBSDU18044979001804504200000105SDUBSB_cf01aa037d91100ea3f2ba4aca5c0cb9_7585&search_date=25122026&expected_price_uuid=01a2ab3d-5122-8031-2100-5608b307746b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=IqT2C1XPbjtAVtSq3hQGdQ&expected_price_source=share&expected_price_currency=brl&expected_price=522"
+    },
+    {
+     "ida": "2027-02-17",
+     "volta": "2027-02-22",
+     "preco": 603.0,
+     "escalas": 0,
+     "fonte": "Aviasales",
+     "link": "https://www.aviasales.com/search/BSB1702RIO22021?t=G318028908001802897100000105BSBGIG18032943001803300600000105SDUBSB_12e0020aaad8386d86dbe02dc0c00569_8754&search_date=25122026&expected_price_uuid=01a2aae3-d83e-8030-ae03-cff961c7cbdf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dfj1QLHFJxSZupZui8zoeQ&expected_price_source=share&expected_price_currency=brl&expected_price=603"
     },
     {
      "ida": "2027-02-06",
@@ -699,6 +703,10 @@
     {
      "d": "2026-12-24",
      "min": 501.0
+    },
+    {
+     "d": "2026-12-25",
+     "min": 511.0
     }
    ]
   }
