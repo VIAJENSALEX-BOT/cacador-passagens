@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T13:08:44Z",
+ "atualizado": "2026-12-27T22:12:25Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
@@ -448,7 +448,7 @@
   "RIO": {
    "nome": "Rio de Janeiro",
    "limite": 700,
-   "mediana": 882.0,
+   "mediana": 881.5,
    "ofertas": [
     {
      "ida": "2027-03-04",
@@ -475,20 +475,20 @@
      "link": "https://www.aviasales.com/search/BSB2202RIO26021?t=LA18032943001803300600000105BSBGIG18036195001803626100000110GIGBSB_f80ca563b1ff3c868197bba1ca2ef957_7945&search_date=26122026&expected_price_uuid=01a2afe6-79ed-8031-20f4-8c39b3cff567&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7shi16VIgRGnVtoNy_d3pA&expected_price_source=share&expected_price_currency=brl&expected_price=549"
     },
     {
+     "ida": "2027-01-26",
+     "volta": "2027-01-29",
+     "preco": 606.0,
+     "escalas": 0,
+     "fonte": "Aviasales",
+     "link": "https://www.aviasales.com/search/BSB2601RIO29011?t=LA18009915001800997800000105BSBGIG18012252001801231500000105GIGBSB_c9dd6a046cfcdd90a9035395eeadd3bd_8766&search_date=27122026&expected_price_uuid=01a2b856-b5ca-8040-2d53-c6427eb6163f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1pk30ZE3mFwCrN4Ymt2q3A&expected_price_source=share&expected_price_currency=brl&expected_price=606"
+    },
+    {
      "ida": "2027-02-06",
      "volta": "2027-02-09",
      "preco": 873.0,
      "escalas": 0,
      "fonte": "Aviasales",
      "link": "https://www.aviasales.com/search/BSB0602RIO09021?t=G318019422001801948500000105BSBGIG18021597001802166300000110GIGBSB_51e01b20353dbb51e5e163580ccb363e_12812&search_date=24122026&expected_price_uuid=01a2a579-4aeb-8040-af2f-7d85e2be5371&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4FjdbeL8ALW0F82u4PPBsQ&expected_price_source=share&expected_price_currency=brl&expected_price=873"
-    },
-    {
-     "ida": "2027-01-22",
-     "volta": "2027-01-24",
-     "preco": 882.0,
-     "escalas": 0,
-     "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB2201RIO24011?t=LA18006459001800652200000105BSBGIG18007683001800774900000110GIGBSB_7f9b4708a8bbc2968a0aedbb4385a15f_12916&search_date=24122026&expected_price_uuid=01a2a5ea-9113-8040-2689-dcb7eb9fb82e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ld8r1ZK2HMvGkBg_q_0ofw&expected_price_source=share&expected_price_currency=brl&expected_price=882"
     }
    ],
    "serie": [
