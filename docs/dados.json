@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T19:47:47Z",
+ "atualizado": "2027-01-02T06:01:31Z",
  "origem": "BSB",
  "desconto_min": 0.3,
  "destinos": {
@@ -177,6 +177,10 @@
     {
      "d": "2027-01-01",
      "min": 1351.0
+    },
+    {
+     "d": "2027-01-02",
+     "min": 1445.0
     }
    ]
   },
@@ -452,7 +456,7 @@
   "RIO": {
    "nome": "Rio de Janeiro",
    "limite": 700,
-   "mediana": 873.0,
+   "mediana": 860.0,
    "ofertas": [
     {
      "ida": "2027-02-26",
@@ -463,19 +467,15 @@
      "link": "https://www.aviasales.com/search/BSB2602RIO03031?t=LA18036714001803677700000105BSBGIG18040932001804099500000105GIGBSB_3453166794ab0c8e121924b47bf0eb50_8000&search_date=30122026&expected_price_uuid=01a2c491-b36e-8040-665c-d94b76a5472e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rWRKA5saxwpZgYBugIcKgA&expected_price_source=share&expected_price_currency=brl&expected_price=558"
     },
     {
-     "ida": "2027-01-26",
-     "volta": "2027-01-29",
-     "preco": 606.0,
-     "escalas": 0,
+     "ida": "2027-01-19",
+     "volta": "2027-01-24",
+     "preco": 1051.0,
+     "escalas": 1,
      "fonte": "Aviasales",
-     "link": "https://www.aviasales.com/search/BSB2601RIO29011?t=LA18009915001800997800000105BSBGIG18012252001801231500000105GIGBSB_c9dd6a046cfcdd90a9035395eeadd3bd_8766&search_date=27122026&expected_price_uuid=01a2b856-b5ca-8040-2d53-c6427eb6163f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1pk30ZE3mFwCrN4Ymt2q3A&expected_price_source=share&expected_price_currency=brl&expected_price=606"
+     "link": "https://www.aviasales.com/search/BSB1901RIO24011?t=LA18003951001800401400000105BSBGIG18007713001800862800001525GIGVCPBSB_218e908e0066eb107f83ab30d9abd84b_15218&search_date=27122026&expected_price_uuid=01a2b84b-13f2-8040-6868-2a90228ec8a2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ACvuzVJ56I0g5Vu6ulzKEQ&expected_price_source=share&expected_price_currency=brl&expected_price=1051"
     }
    ],
    "serie": [
-    {
-     "d": "2026-11-03",
-     "min": 500.0
-    },
     {
      "d": "2026-11-04",
      "min": 954.0
@@ -710,6 +710,10 @@
     },
     {
      "d": "2027-01-01",
+     "min": 558.0
+    },
+    {
+     "d": "2027-01-02",
      "min": 558.0
     }
    ]
